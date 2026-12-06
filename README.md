@@ -24,21 +24,21 @@
 ![Total Downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ruslanlap/ruslanlap/master/stats/total_downloads_shield.json) ![Monthly Growth](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/ruslanlap/ruslanlap/master/stats/growth_shield.json)
 
 <!-- TOTAL_DL_START -->
-**Total downloads across my plugins:** **27 283** 🚀
+**Total downloads across my plugins:** **27 747** 🚀
 
-**Monthly Growth:** +6.5% 📈 | **Weekly Avg:** 279 downloads
+**Monthly Growth:** +7.8% 📈 | **Weekly Avg:** 327 downloads
 
 ### 🏆 Top Performing Plugins
 
 | 🏅 Rank | Plugin | Downloads | Share of Total | Latest Release |
 |---------|--------|-----------|----------------|----------------|
-| 🥇 | 🎥 **[Video Downloader](https://github.com/ruslanlap/PowerToysRun-VideoDownloader)** | 7,280 | 26.7% | v1.4.1 (Nov 16, 2026) |
-| 🥈 | ⚡ **[Speed Test](https://github.com/ruslanlap/PowerToysRun-SpeedTest)** | 5,962 | 21.9% | v1.2.0 (Nov 23, 2026) |
-| 🥉 | 📚 **[Definition](https://github.com/ruslanlap/PowerToysRun-Definition)** | 3,091 | 11.3% | v1.7.4 (Sep 25, 2026) |
-| 4️⃣ | 🍅 **[Pomodoro](https://github.com/ruslanlap/PowerToysRun-Pomodoro)** | 2,246 | 8.2% | v1.2.4 (Nov 15, 2026) |
-| 5️⃣ | 🌤️ **[Weather](https://github.com/ruslanlap/PowerToysRun-Weather)** | 2,055 | 7.5% | v1.0.2 (Sep 11, 2026) |
+| 🥇 | 🎥 **[Video Downloader](https://github.com/ruslanlap/PowerToysRun-VideoDownloader)** | 7,570 | 27.3% | v1.4.1 (Nov 16, 2026) |
+| 🥈 | ⚡ **[Speed Test](https://github.com/ruslanlap/PowerToysRun-SpeedTest)** | 6,012 | 21.7% | v1.4.0 (Dec 02, 2026) |
+| 🥉 | 📚 **[Definition](https://github.com/ruslanlap/PowerToysRun-Definition)** | 3,105 | 11.2% | v1.7.4 (Sep 25, 2026) |
+| 4️⃣ | 🍅 **[Pomodoro](https://github.com/ruslanlap/PowerToysRun-Pomodoro)** | 2,257 | 8.1% | v1.2.4 (Nov 15, 2026) |
+| 5️⃣ | 🌤️ **[Weather](https://github.com/ruslanlap/PowerToysRun-Weather)** | 2,060 | 7.4% | v1.0.2 (Sep 11, 2026) |
 
-*📊 Smart analytics updated weekly via automated workflows • Last updated: Nov 29, 2026*
+*📊 Smart analytics updated weekly via automated workflows • Last updated: Dec 06, 2026*
 
 <details>
 <summary>📈 View Detailed Analytics & Trends</summary>
@@ -49,11 +49,11 @@
 - **Plugin Performance**: Individual plugin download trends
 
 ### 🎯 Key Metrics
-- **Total Downloads**: 27,283 across all plugins
-- **Active Plugins**: 29 repositories with downloads
-- **Average per Active Plugin**: 941 downloads
-- **Top Performer**: Video Downloader (26.7% of total downloads)
-- **Top 5 Combined**: 20,634 (75.6% of total downloads)
+- **Total Downloads**: 27,747 across all plugins
+- **Active Plugins**: 31 repositories with downloads
+- **Average per Active Plugin**: 895 downloads
+- **Top Performer**: Video Downloader (27.3% of total downloads)
+- **Top 5 Combined**: 21,004 (75.7% of total downloads)
 
 ### 🔍 Plugin Details
 Click on any plugin name to view its repository and release notes:
