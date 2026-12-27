@@ -2,19 +2,19 @@
   "owner": "ruslanlap",
   "filter": ".*",
   "include_prereleases": true,
-  "generated_at": "2026-12-20T12:31:52Z",
-  "grand_total": 28567,
-  "grand_total_human": "28 567",
+  "generated_at": "2026-12-27T13:30:44Z",
+  "grand_total": 29005,
+  "grand_total_human": "29 005",
   "growth": {
-    "monthly_growth": "+8.5%",
-    "weekly_avg": "403",
-    "growth_pct": 8.537234042553193
+    "monthly_growth": "+7.9%",
+    "weekly_avg": "444",
+    "growth_pct": 7.9215657091829135
   },
   "repos": [
     {
       "repo": "PowerToysRun-VideoDownloader",
       "html_url": "https://github.com/ruslanlap/PowerToysRun-VideoDownloader",
-      "downloads": 8135,
+      "downloads": 8437,
       "releases": [
         {
           "tag": "v1.4.1",
@@ -30,7 +30,7 @@
             },
             {
               "name": "VideoDownloader-1.4.1-ARM64.zip",
-              "download_count": 10,
+              "download_count": 16,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-VideoDownloader/releases/download/v1.4.1/VideoDownloader-1.4.1-ARM64.zip"
             },
             {
@@ -40,7 +40,7 @@
             },
             {
               "name": "VideoDownloader-1.4.1-x64.zip",
-              "download_count": 48,
+              "download_count": 60,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-VideoDownloader/releases/download/v1.4.1/VideoDownloader-1.4.1-x64.zip"
             },
             {
@@ -50,16 +50,16 @@
             },
             {
               "name": "VideoDownloader-Setup-1.4.1-arm64.exe",
-              "download_count": 366,
+              "download_count": 444,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-VideoDownloader/releases/download/v1.4.1/VideoDownloader-Setup-1.4.1-arm64.exe"
             },
             {
               "name": "VideoDownloader-Setup-1.4.1-x64.exe",
-              "download_count": 387,
+              "download_count": 465,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-VideoDownloader/releases/download/v1.4.1/VideoDownloader-Setup-1.4.1-x64.exe"
             }
           ],
-          "release_total": 816
+          "release_total": 990
         },
         {
           "tag": "v1.4.0",
@@ -410,16 +410,16 @@
             },
             {
               "name": "VideoDownloader-Setup-1.2.3-arm64.exe",
-              "download_count": 259,
+              "download_count": 295,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-VideoDownloader/releases/download/v1.2.3/VideoDownloader-Setup-1.2.3-arm64.exe"
             },
             {
               "name": "VideoDownloader-Setup-1.2.3-x64.exe",
-              "download_count": 474,
+              "download_count": 566,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-VideoDownloader/releases/download/v1.2.3/VideoDownloader-Setup-1.2.3-x64.exe"
             }
           ],
-          "release_total": 763
+          "release_total": 891
         },
         {
           "tag": "v1.2.2",
@@ -900,7 +900,7 @@
     {
       "repo": "PowerToysRun-SpeedTest",
       "html_url": "https://github.com/ruslanlap/PowerToysRun-SpeedTest",
-      "downloads": 6050,
+      "downloads": 6058,
       "releases": [
         {
           "tag": "v1.4.0",
@@ -926,7 +926,7 @@
             },
             {
               "name": "SpeedTest-1.4.0-x64.zip",
-              "download_count": 25,
+              "download_count": 33,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.4.0/SpeedTest-1.4.0-x64.zip"
             },
             {
@@ -935,7 +935,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-SpeedTest/releases/download/v1.4.0/SpeedTest-1.4.0-x64.zip.sha256"
             }
           ],
-          "release_total": 34
+          "release_total": 42
         },
         {
           "tag": "v1.3.0",
@@ -1292,7 +1292,7 @@
     {
       "repo": "PowerToysRun-Definition",
       "html_url": "https://github.com/ruslanlap/PowerToysRun-Definition",
-      "downloads": 3133,
+      "downloads": 3154,
       "releases": [
         {
           "tag": "v1.7.4",
@@ -1303,31 +1303,31 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 1,
+              "download_count": 2,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.7.4/checksums.txt"
             },
             {
               "name": "Definition-1.7.4-ARM64.zip",
-              "download_count": 5,
+              "download_count": 6,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.7.4/Definition-1.7.4-ARM64.zip"
             },
             {
               "name": "Definition-1.7.4-ARM64.zip.sha256",
-              "download_count": 0,
+              "download_count": 2,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.7.4/Definition-1.7.4-ARM64.zip.sha256"
             },
             {
               "name": "Definition-1.7.4-x64.zip",
-              "download_count": 92,
+              "download_count": 97,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.7.4/Definition-1.7.4-x64.zip"
             },
             {
               "name": "Definition-1.7.4-x64.zip.sha256",
-              "download_count": 1,
+              "download_count": 3,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.7.4/Definition-1.7.4-x64.zip.sha256"
             }
           ],
-          "release_total": 99
+          "release_total": 110
         },
         {
           "tag": "v1.7.3",
@@ -1378,7 +1378,7 @@
             },
             {
               "name": "Definition-1.7.2-ARM64.zip",
-              "download_count": 2,
+              "download_count": 3,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.7.2/Definition-1.7.2-ARM64.zip"
             },
             {
@@ -1397,7 +1397,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.7.2/Definition-1.7.2-x64.zip.sha256"
             }
           ],
-          "release_total": 4
+          "release_total": 5
         },
         {
           "tag": "v1.7.1",
@@ -1553,7 +1553,7 @@
             },
             {
               "name": "Definition-1.5.4-ARM64.zip",
-              "download_count": 11,
+              "download_count": 12,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.5.4/Definition-1.5.4-ARM64.zip"
             },
             {
@@ -1563,7 +1563,7 @@
             },
             {
               "name": "Definition-1.5.4-x64.zip",
-              "download_count": 136,
+              "download_count": 137,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.5.4/Definition-1.5.4-x64.zip"
             },
             {
@@ -1572,7 +1572,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.5.4/Definition-1.5.4-x64.zip.sha256"
             }
           ],
-          "release_total": 147
+          "release_total": 149
         },
         {
           "tag": "v1.5.3",
@@ -1848,7 +1848,7 @@
             },
             {
               "name": "Definition-1.3.1-x64.zip",
-              "download_count": 6,
+              "download_count": 7,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.3.1/Definition-1.3.1-x64.zip"
             },
             {
@@ -1857,7 +1857,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v1.3.1/Definition-1.3.1-x64.zip.sha256"
             }
           ],
-          "release_total": 15
+          "release_total": 16
         },
         {
           "tag": "v1.3.0",
@@ -2118,18 +2118,18 @@
             },
             {
               "name": "Definition-v0.90.1-x64.zip",
-              "download_count": 803,
+              "download_count": 809,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Definition/releases/download/v0.90.1/Definition-v0.90.1-x64.zip"
             }
           ],
-          "release_total": 835
+          "release_total": 841
         }
       ]
     },
     {
       "repo": "PowerToysRun-Pomodoro",
       "html_url": "https://github.com/ruslanlap/PowerToysRun-Pomodoro",
-      "downloads": 2310,
+      "downloads": 2320,
       "releases": [
         {
           "tag": "v1.2.5",
@@ -2150,7 +2150,7 @@
             },
             {
               "name": "Pomodoro-x64.zip",
-              "download_count": 22,
+              "download_count": 29,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Pomodoro/releases/download/v1.2.5/Pomodoro-x64.zip"
             },
             {
@@ -2159,7 +2159,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Pomodoro/releases/download/v1.2.5/Pomodoro-x64.zip.sha256"
             }
           ],
-          "release_total": 29
+          "release_total": 36
         },
         {
           "tag": "v1.2.4",
@@ -2378,7 +2378,7 @@
             },
             {
               "name": "Pomodoro-0.90.1-x64.zip",
-              "download_count": 616,
+              "download_count": 619,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Pomodoro/releases/download/v0.90.1/Pomodoro-0.90.1-x64.zip"
             },
             {
@@ -2402,7 +2402,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Pomodoro/releases/download/v0.90.1/Pomodoro-x64.zip"
             }
           ],
-          "release_total": 851
+          "release_total": 854
         },
         {
           "tag": "v1.0.0",
@@ -2429,7 +2429,7 @@
     {
       "repo": "PowerToysRun-Weather",
       "html_url": "https://github.com/ruslanlap/PowerToysRun-Weather",
-      "downloads": 2073,
+      "downloads": 2081,
       "releases": [
         {
           "tag": "v1.0.2",
@@ -2440,16 +2440,16 @@
           "assets": [
             {
               "name": "Weather-ARM64.zip",
-              "download_count": 6,
+              "download_count": 7,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Weather/releases/download/v1.0.2/Weather-ARM64.zip"
             },
             {
               "name": "Weather-x64.zip",
-              "download_count": 40,
+              "download_count": 43,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Weather/releases/download/v1.0.2/Weather-x64.zip"
             }
           ],
-          "release_total": 46
+          "release_total": 50
         },
         {
           "tag": "v0.90.1",
@@ -2470,7 +2470,7 @@
             },
             {
               "name": "Weather-0.90.1-x64.zip",
-              "download_count": 632,
+              "download_count": 636,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Weather/releases/download/v0.90.1/Weather-0.90.1-x64.zip"
             },
             {
@@ -2484,7 +2484,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Weather/releases/download/v0.90.1/Weather-x64.zip"
             }
           ],
-          "release_total": 953
+          "release_total": 957
         },
         {
           "tag": "v1.0.1",
@@ -2541,7 +2541,7 @@
     {
       "repo": "CommunityPowerToysRunPlugin-QuickNotes",
       "html_url": "https://github.com/ruslanlap/CommunityPowerToysRunPlugin-QuickNotes",
-      "downloads": 1771,
+      "downloads": 1777,
       "releases": [
         {
           "tag": "v1.1.0",
@@ -2562,7 +2562,7 @@
             },
             {
               "name": "QuickNotes-1.1.0-x64.zip",
-              "download_count": 93,
+              "download_count": 98,
               "browser_download_url": "https://github.com/ruslanlap/CommunityPowerToysRunPlugin-QuickNotes/releases/download/v1.1.0/QuickNotes-1.1.0-x64.zip"
             },
             {
@@ -2571,7 +2571,7 @@
               "browser_download_url": "https://github.com/ruslanlap/CommunityPowerToysRunPlugin-QuickNotes/releases/download/v1.1.0/QuickNotes-1.1.0-x64.zip.sha256"
             }
           ],
-          "release_total": 103
+          "release_total": 108
         },
         {
           "tag": "v1.0.12",
@@ -2622,7 +2622,7 @@
             },
             {
               "name": "QuickNotes-1.0.11-x64.zip",
-              "download_count": 273,
+              "download_count": 274,
               "browser_download_url": "https://github.com/ruslanlap/CommunityPowerToysRunPlugin-QuickNotes/releases/download/v1.0.11/QuickNotes-1.0.11-x64.zip"
             },
             {
@@ -2631,7 +2631,7 @@
               "browser_download_url": "https://github.com/ruslanlap/CommunityPowerToysRunPlugin-QuickNotes/releases/download/v1.0.11/QuickNotes-1.0.11-x64.zip.sha256"
             }
           ],
-          "release_total": 304
+          "release_total": 305
         },
         {
           "tag": "v1.0.10",
@@ -2953,7 +2953,7 @@
     {
       "repo": "PowerToysRun-Hotkeys",
       "html_url": "https://github.com/ruslanlap/PowerToysRun-Hotkeys",
-      "downloads": 1293,
+      "downloads": 1302,
       "releases": [
         {
           "tag": "v1.1.1",
@@ -2964,7 +2964,7 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 6,
+              "download_count": 7,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Hotkeys/releases/download/v1.1.1/checksums.txt"
             },
             {
@@ -2979,16 +2979,16 @@
             },
             {
               "name": "Hotkeys-1.1.1-x64.zip",
-              "download_count": 467,
+              "download_count": 474,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Hotkeys/releases/download/v1.1.1/Hotkeys-1.1.1-x64.zip"
             },
             {
               "name": "Hotkeys-1.1.1-x64.zip.sha256",
-              "download_count": 5,
+              "download_count": 6,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Hotkeys/releases/download/v1.1.1/Hotkeys-1.1.1-x64.zip.sha256"
             }
           ],
-          "release_total": 518
+          "release_total": 527
         },
         {
           "tag": "v1.1.0",
@@ -3085,7 +3085,7 @@
     {
       "repo": "PowerToysRun-RandomGen",
       "html_url": "https://github.com/ruslanlap/PowerToysRun-RandomGen",
-      "downloads": 1182,
+      "downloads": 1189,
       "releases": [
         {
           "tag": "v1.1.0",
@@ -3111,7 +3111,7 @@
             },
             {
               "name": "RandomGen-1.1.0-x64.zip",
-              "download_count": 72,
+              "download_count": 73,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-RandomGen/releases/download/v1.1.0/RandomGen-1.1.0-x64.zip"
             },
             {
@@ -3120,7 +3120,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-RandomGen/releases/download/v1.1.0/RandomGen-1.1.0-x64.zip.sha256"
             }
           ],
-          "release_total": 84
+          "release_total": 85
         },
         {
           "tag": "v1.0.3",
@@ -3226,11 +3226,11 @@
             },
             {
               "name": "RandomGen-v1.0.0-x64.zip",
-              "download_count": 18,
+              "download_count": 24,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-RandomGen/releases/download/v1.0.0/RandomGen-v1.0.0-x64.zip"
             }
           ],
-          "release_total": 25
+          "release_total": 31
         },
         {
           "tag": "latest",
@@ -3257,7 +3257,7 @@
     {
       "repo": "PowerToysRun-CheatSheets",
       "html_url": "https://github.com/ruslanlap/PowerToysRun-CheatSheets",
-      "downloads": 915,
+      "downloads": 919,
       "releases": [
         {
           "tag": "v1.0.0",
@@ -3278,7 +3278,7 @@
             },
             {
               "name": "CheatSheets-1.0.0-x64.zip",
-              "download_count": 830,
+              "download_count": 833,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-CheatSheets/releases/download/v1.0.0/CheatSheets-1.0.0-x64.zip"
             },
             {
@@ -3288,18 +3288,18 @@
             },
             {
               "name": "checksums.txt",
-              "download_count": 13,
+              "download_count": 14,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-CheatSheets/releases/download/v1.0.0/checksums.txt"
             }
           ],
-          "release_total": 915
+          "release_total": 919
         }
       ]
     },
     {
       "repo": "PowerToysRun-QuickAi",
       "html_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi",
-      "downloads": 812,
+      "downloads": 853,
       "releases": [
         {
           "tag": "v1.4.1",
@@ -3310,12 +3310,12 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 5,
+              "download_count": 9,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.4.1/checksums.txt"
             },
             {
               "name": "QuickAi-1.4.1-ARM64.zip",
-              "download_count": 11,
+              "download_count": 12,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.4.1/QuickAi-1.4.1-ARM64.zip"
             },
             {
@@ -3325,7 +3325,7 @@
             },
             {
               "name": "QuickAi-1.4.1-x64.zip",
-              "download_count": 105,
+              "download_count": 111,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.4.1/QuickAi-1.4.1-x64.zip"
             },
             {
@@ -3334,7 +3334,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.4.1/QuickAi-1.4.1-x64.zip.sha256"
             }
           ],
-          "release_total": 129
+          "release_total": 140
         },
         {
           "tag": "v1.4.0",
@@ -3354,12 +3354,12 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 1,
+              "download_count": 2,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.3.1/checksums.txt"
             },
             {
               "name": "QuickAi-1.3.1-ARM64.zip",
-              "download_count": 4,
+              "download_count": 5,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.3.1/QuickAi-1.3.1-ARM64.zip"
             },
             {
@@ -3369,7 +3369,7 @@
             },
             {
               "name": "QuickAi-1.3.1-x64.zip",
-              "download_count": 4,
+              "download_count": 5,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.3.1/QuickAi-1.3.1-x64.zip"
             },
             {
@@ -3378,7 +3378,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.3.1/QuickAi-1.3.1-x64.zip.sha256"
             }
           ],
-          "release_total": 11
+          "release_total": 14
         },
         {
           "tag": "v1.3.0",
@@ -3389,12 +3389,12 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 1,
+              "download_count": 2,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.3.0/checksums.txt"
             },
             {
               "name": "QuickAi-1.3.0-ARM64.zip",
-              "download_count": 4,
+              "download_count": 5,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.3.0/QuickAi-1.3.0-ARM64.zip"
             },
             {
@@ -3404,7 +3404,7 @@
             },
             {
               "name": "QuickAi-1.3.0-x64.zip",
-              "download_count": 4,
+              "download_count": 5,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.3.0/QuickAi-1.3.0-x64.zip"
             },
             {
@@ -3413,7 +3413,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.3.0/QuickAi-1.3.0-x64.zip.sha256"
             }
           ],
-          "release_total": 11
+          "release_total": 14
         },
         {
           "tag": "v1.2.1",
@@ -3424,12 +3424,12 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 3,
+              "download_count": 4,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.2.1/checksums.txt"
             },
             {
               "name": "QuickAi-1.2.1-ARM64.zip",
-              "download_count": 32,
+              "download_count": 33,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.2.1/QuickAi-1.2.1-ARM64.zip"
             },
             {
@@ -3439,7 +3439,7 @@
             },
             {
               "name": "QuickAi-1.2.1-x64.zip",
-              "download_count": 370,
+              "download_count": 371,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.2.1/QuickAi-1.2.1-x64.zip"
             },
             {
@@ -3448,7 +3448,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.2.1/QuickAi-1.2.1-x64.zip.sha256"
             }
           ],
-          "release_total": 411
+          "release_total": 414
         },
         {
           "tag": "v1.2.0",
@@ -3459,12 +3459,12 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 3,
+              "download_count": 4,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.2.0/checksums.txt"
             },
             {
               "name": "QuickAi-1.2.0-ARM64.zip",
-              "download_count": 8,
+              "download_count": 9,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.2.0/QuickAi-1.2.0-ARM64.zip"
             },
             {
@@ -3474,7 +3474,7 @@
             },
             {
               "name": "QuickAi-1.2.0-x64.zip",
-              "download_count": 12,
+              "download_count": 13,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.2.0/QuickAi-1.2.0-x64.zip"
             },
             {
@@ -3483,7 +3483,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.2.0/QuickAi-1.2.0-x64.zip.sha256"
             }
           ],
-          "release_total": 31
+          "release_total": 34
         },
         {
           "tag": "v1.1.1",
@@ -3494,12 +3494,12 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 2,
+              "download_count": 3,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.1/checksums.txt"
             },
             {
               "name": "QuickAi-1.1.1-ARM64.zip",
-              "download_count": 4,
+              "download_count": 5,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.1/QuickAi-1.1.1-ARM64.zip"
             },
             {
@@ -3509,7 +3509,7 @@
             },
             {
               "name": "QuickAi-1.1.1-x64.zip",
-              "download_count": 37,
+              "download_count": 38,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.1/QuickAi-1.1.1-x64.zip"
             },
             {
@@ -3518,7 +3518,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.1/QuickAi-1.1.1-x64.zip.sha256"
             }
           ],
-          "release_total": 47
+          "release_total": 50
         },
         {
           "tag": "v1.1.2-dev-prev",
@@ -3529,12 +3529,12 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 3,
+              "download_count": 4,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.2-dev-prev/checksums.txt"
             },
             {
               "name": "QuickAi-1.1.2-dev-prev-ARM64.zip",
-              "download_count": 6,
+              "download_count": 7,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.2-dev-prev/QuickAi-1.1.2-dev-prev-ARM64.zip"
             },
             {
@@ -3544,7 +3544,7 @@
             },
             {
               "name": "QuickAi-1.1.2-dev-prev-x64.zip",
-              "download_count": 16,
+              "download_count": 17,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.2-dev-prev/QuickAi-1.1.2-dev-prev-x64.zip"
             },
             {
@@ -3553,7 +3553,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.2-dev-prev/QuickAi-1.1.2-dev-prev-x64.zip.sha256"
             }
           ],
-          "release_total": 31
+          "release_total": 34
         },
         {
           "tag": "v1.1.1-dev-pre",
@@ -3564,12 +3564,12 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 4,
+              "download_count": 5,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.1-dev-pre/checksums.txt"
             },
             {
               "name": "QuickAi-1.1.1-dev-pre-ARM64.zip",
-              "download_count": 7,
+              "download_count": 8,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.1-dev-pre/QuickAi-1.1.1-dev-pre-ARM64.zip"
             },
             {
@@ -3579,7 +3579,7 @@
             },
             {
               "name": "QuickAi-1.1.1-dev-pre-x64.zip",
-              "download_count": 10,
+              "download_count": 11,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.1-dev-pre/QuickAi-1.1.1-dev-pre-x64.zip"
             },
             {
@@ -3588,7 +3588,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.1-dev-pre/QuickAi-1.1.1-dev-pre-x64.zip.sha256"
             }
           ],
-          "release_total": 29
+          "release_total": 32
         },
         {
           "tag": "v1.0.1",
@@ -3599,12 +3599,12 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 4,
+              "download_count": 5,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.0.1/checksums.txt"
             },
             {
               "name": "QuickAi-1.0.1-ARM64.zip",
-              "download_count": 7,
+              "download_count": 8,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.0.1/QuickAi-1.0.1-ARM64.zip"
             },
             {
@@ -3614,7 +3614,7 @@
             },
             {
               "name": "QuickAi-1.0.1-x64.zip",
-              "download_count": 10,
+              "download_count": 11,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.0.1/QuickAi-1.0.1-x64.zip"
             },
             {
@@ -3623,7 +3623,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.0.1/QuickAi-1.0.1-x64.zip.sha256"
             }
           ],
-          "release_total": 29
+          "release_total": 32
         },
         {
           "tag": "v1.1.0",
@@ -3634,12 +3634,12 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 3,
+              "download_count": 4,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.0/checksums.txt"
             },
             {
               "name": "QuickAi-1.1.0-ARM64.zip",
-              "download_count": 9,
+              "download_count": 10,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.0/QuickAi-1.1.0-ARM64.zip"
             },
             {
@@ -3649,7 +3649,7 @@
             },
             {
               "name": "QuickAi-1.1.0-x64.zip",
-              "download_count": 30,
+              "download_count": 31,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.0/QuickAi-1.1.0-x64.zip"
             },
             {
@@ -3658,7 +3658,7 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.1.0/QuickAi-1.1.0-x64.zip.sha256"
             }
           ],
-          "release_total": 48
+          "release_total": 51
         },
         {
           "tag": "v1.0.0",
@@ -3669,12 +3669,12 @@
           "assets": [
             {
               "name": "checksums.txt",
-              "download_count": 3,
+              "download_count": 4,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.0.0/checksums.txt"
             },
             {
               "name": "QuickAi-1.0.0-ARM64.zip",
-              "download_count": 12,
+              "download_count": 13,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.0.0/QuickAi-1.0.0-ARM64.zip"
             },
             {
@@ -3684,7 +3684,7 @@
             },
             {
               "name": "QuickAi-1.0.0-x64.zip",
-              "download_count": 14,
+              "download_count": 15,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.0.0/QuickAi-1.0.0-x64.zip"
             },
             {
@@ -3693,14 +3693,14 @@
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-QuickAi/releases/download/v1.0.0/QuickAi-1.0.0-x64.zip.sha256"
             }
           ],
-          "release_total": 35
+          "release_total": 38
         }
       ]
     },
     {
       "repo": "PowerToysRun-Magic8Ball",
       "html_url": "https://github.com/ruslanlap/PowerToysRun-Magic8Ball",
-      "downloads": 125,
+      "downloads": 130,
       "releases": [
         {
           "tag": "v1.0.2",
@@ -3716,11 +3716,11 @@
             },
             {
               "name": "Magic8Ball-x64.zip",
-              "download_count": 102,
+              "download_count": 103,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Magic8Ball/releases/download/v1.0.2/Magic8Ball-x64.zip"
             }
           ],
-          "release_total": 103
+          "release_total": 104
         },
         {
           "tag": "v1.0.1",
@@ -3736,11 +3736,11 @@
             },
             {
               "name": "Magic8Ball-x64.zip",
-              "download_count": 7,
+              "download_count": 11,
               "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-Magic8Ball/releases/download/v1.0.1/Magic8Ball-x64.zip"
             }
           ],
-          "release_total": 11
+          "release_total": 15
         },
         {
           "tag": "v1.0.0",
@@ -3842,56 +3842,9 @@
       ]
     },
     {
-      "repo": "GitLeaks-Guard-CLI",
-      "html_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI",
-      "downloads": 90,
-      "releases": [
-        {
-          "tag": "v0.0.1",
-          "name": "v0.0.1",
-          "draft": false,
-          "prerelease": false,
-          "published_at": "2025-11-05T14:52:48Z",
-          "assets": [
-            {
-              "name": "gitleaks-guard-linux-arm64",
-              "download_count": 6,
-              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-linux-arm64"
-            },
-            {
-              "name": "gitleaks-guard-linux-x64",
-              "download_count": 6,
-              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-linux-x64"
-            },
-            {
-              "name": "gitleaks-guard-macos-arm64",
-              "download_count": 44,
-              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-macos-arm64"
-            },
-            {
-              "name": "gitleaks-guard-macos-x64",
-              "download_count": 21,
-              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-macos-x64"
-            },
-            {
-              "name": "gitleaks-guard-windows-arm64.exe",
-              "download_count": 8,
-              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-windows-arm64.exe"
-            },
-            {
-              "name": "gitleaks-guard-windows-x64.exe",
-              "download_count": 5,
-              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-windows-x64.exe"
-            }
-          ],
-          "release_total": 90
-        }
-      ]
-    },
-    {
       "repo": "pagespeed-insights-mcp",
       "html_url": "https://github.com/ruslanlap/pagespeed-insights-mcp",
-      "downloads": 81,
+      "downloads": 93,
       "releases": [
         {
           "tag": "v2.5.0",
@@ -3902,7 +3855,7 @@
           "assets": [
             {
               "name": "pagespeed-insights-mcp-v2.5.0-dist.tar.gz",
-              "download_count": 3,
+              "download_count": 4,
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.5.0/pagespeed-insights-mcp-v2.5.0-dist.tar.gz"
             },
             {
@@ -3911,7 +3864,7 @@
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.5.0/pagespeed-insights-mcp-v2.5.0-dist.tar.gz.sha256"
             }
           ],
-          "release_total": 5
+          "release_total": 6
         },
         {
           "tag": "v2.4.0",
@@ -3922,7 +3875,7 @@
           "assets": [
             {
               "name": "pagespeed-insights-mcp-v2.4.0-dist.tar.gz",
-              "download_count": 2,
+              "download_count": 4,
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.4.0/pagespeed-insights-mcp-v2.4.0-dist.tar.gz"
             },
             {
@@ -3931,7 +3884,7 @@
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.4.0/pagespeed-insights-mcp-v2.4.0-dist.tar.gz.sha256"
             }
           ],
-          "release_total": 3
+          "release_total": 5
         },
         {
           "tag": "v2.3.1",
@@ -3942,7 +3895,7 @@
           "assets": [
             {
               "name": "pagespeed-insights-mcp-v2.3.1-dist.tar.gz",
-              "download_count": 1,
+              "download_count": 2,
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.3.1/pagespeed-insights-mcp-v2.3.1-dist.tar.gz"
             },
             {
@@ -3951,7 +3904,7 @@
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.3.1/pagespeed-insights-mcp-v2.3.1-dist.tar.gz.sha256"
             }
           ],
-          "release_total": 2
+          "release_total": 3
         },
         {
           "tag": "v2.3.0",
@@ -3962,7 +3915,7 @@
           "assets": [
             {
               "name": "pagespeed-insights-mcp-v2.3.0-dist.tar.gz",
-              "download_count": 1,
+              "download_count": 2,
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.3.0/pagespeed-insights-mcp-v2.3.0-dist.tar.gz"
             },
             {
@@ -3971,7 +3924,7 @@
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.3.0/pagespeed-insights-mcp-v2.3.0-dist.tar.gz.sha256"
             }
           ],
-          "release_total": 2
+          "release_total": 3
         },
         {
           "tag": "v2.2.0",
@@ -3982,7 +3935,7 @@
           "assets": [
             {
               "name": "pagespeed-insights-mcp-v2.2.0-dist.tar.gz",
-              "download_count": 6,
+              "download_count": 7,
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.2.0/pagespeed-insights-mcp-v2.2.0-dist.tar.gz"
             },
             {
@@ -3991,7 +3944,7 @@
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.2.0/pagespeed-insights-mcp-v2.2.0-dist.tar.gz.sha256"
             }
           ],
-          "release_total": 8
+          "release_total": 9
         },
         {
           "tag": "v2.1.2",
@@ -4002,7 +3955,7 @@
           "assets": [
             {
               "name": "pagespeed-insights-mcp-v2.1.2-dist.tar.gz",
-              "download_count": 3,
+              "download_count": 5,
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.1.2/pagespeed-insights-mcp-v2.1.2-dist.tar.gz"
             },
             {
@@ -4011,7 +3964,7 @@
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.1.2/pagespeed-insights-mcp-v2.1.2-dist.tar.gz.sha256"
             }
           ],
-          "release_total": 5
+          "release_total": 7
         },
         {
           "tag": "v2.1.1",
@@ -4022,7 +3975,7 @@
           "assets": [
             {
               "name": "pagespeed-insights-mcp-v2.1.1-dist.tar.gz",
-              "download_count": 2,
+              "download_count": 3,
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.1.1/pagespeed-insights-mcp-v2.1.1-dist.tar.gz"
             },
             {
@@ -4031,7 +3984,7 @@
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.1.1/pagespeed-insights-mcp-v2.1.1-dist.tar.gz.sha256"
             }
           ],
-          "release_total": 3
+          "release_total": 4
         },
         {
           "tag": "v2.1.0",
@@ -4042,7 +3995,7 @@
           "assets": [
             {
               "name": "pagespeed-insights-mcp-v2.1.0-dist.tar.gz",
-              "download_count": 7,
+              "download_count": 8,
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.1.0/pagespeed-insights-mcp-v2.1.0-dist.tar.gz"
             },
             {
@@ -4051,7 +4004,7 @@
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.1.0/pagespeed-insights-mcp-v2.1.0-dist.tar.gz.sha256"
             }
           ],
-          "release_total": 11
+          "release_total": 12
         },
         {
           "tag": "v2.0.4",
@@ -4062,7 +4015,7 @@
           "assets": [
             {
               "name": "pagespeed-insights-mcp-v2.0.4-dist.tar.gz",
-              "download_count": 5,
+              "download_count": 6,
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.0.4/pagespeed-insights-mcp-v2.0.4-dist.tar.gz"
             },
             {
@@ -4071,7 +4024,7 @@
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.0.4/pagespeed-insights-mcp-v2.0.4-dist.tar.gz.sha256"
             }
           ],
-          "release_total": 9
+          "release_total": 10
         },
         {
           "tag": "v2.0.3",
@@ -4082,7 +4035,7 @@
           "assets": [
             {
               "name": "pagespeed-insights-mcp-v2.0.3-dist.tar.gz",
-              "download_count": 2,
+              "download_count": 3,
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.0.3/pagespeed-insights-mcp-v2.0.3-dist.tar.gz"
             },
             {
@@ -4091,7 +4044,7 @@
               "browser_download_url": "https://github.com/ruslanlap/pagespeed-insights-mcp/releases/download/v2.0.3/pagespeed-insights-mcp-v2.0.3-dist.tar.gz.sha256"
             }
           ],
-          "release_total": 3
+          "release_total": 4
         },
         {
           "tag": "v2.0.2",
@@ -4434,9 +4387,56 @@
       ]
     },
     {
+      "repo": "GitLeaks-Guard-CLI",
+      "html_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI",
+      "downloads": 90,
+      "releases": [
+        {
+          "tag": "v0.0.1",
+          "name": "v0.0.1",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2025-11-05T14:52:48Z",
+          "assets": [
+            {
+              "name": "gitleaks-guard-linux-arm64",
+              "download_count": 6,
+              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-linux-arm64"
+            },
+            {
+              "name": "gitleaks-guard-linux-x64",
+              "download_count": 6,
+              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-linux-x64"
+            },
+            {
+              "name": "gitleaks-guard-macos-arm64",
+              "download_count": 44,
+              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-macos-arm64"
+            },
+            {
+              "name": "gitleaks-guard-macos-x64",
+              "download_count": 21,
+              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-macos-x64"
+            },
+            {
+              "name": "gitleaks-guard-windows-arm64.exe",
+              "download_count": 8,
+              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-windows-arm64.exe"
+            },
+            {
+              "name": "gitleaks-guard-windows-x64.exe",
+              "download_count": 5,
+              "browser_download_url": "https://github.com/ruslanlap/GitLeaks-Guard-CLI/releases/download/v0.0.1/gitleaks-guard-windows-x64.exe"
+            }
+          ],
+          "release_total": 90
+        }
+      ]
+    },
+    {
       "repo": "Telegram-SavedMessages-Export",
       "html_url": "https://github.com/ruslanlap/Telegram-SavedMessages-Export",
-      "downloads": 64,
+      "downloads": 65,
       "releases": [
         {
           "tag": "v1.0.0",
@@ -4457,11 +4457,11 @@
             },
             {
               "name": "TelegramNotionExporter-Windows.zip",
-              "download_count": 20,
+              "download_count": 21,
               "browser_download_url": "https://github.com/ruslanlap/Telegram-SavedMessages-Export/releases/download/v1.0.0/TelegramNotionExporter-Windows.zip"
             }
           ],
-          "release_total": 64
+          "release_total": 65
         }
       ]
     },
@@ -4864,7 +4864,7 @@
     {
       "repo": "CmdPal-Definition",
       "html_url": "https://github.com/ruslanlap/CmdPal-Definition",
-      "downloads": 38,
+      "downloads": 40,
       "releases": [
         {
           "tag": "v1.0.4",
@@ -4880,7 +4880,7 @@
             },
             {
               "name": "DefinitionExtension_1.0.4.0_x64.msix",
-              "download_count": 3,
+              "download_count": 4,
               "browser_download_url": "https://github.com/ruslanlap/CmdPal-Definition/releases/download/v1.0.4/DefinitionExtension_1.0.4.0_x64.msix"
             },
             {
@@ -4889,7 +4889,7 @@
               "browser_download_url": "https://github.com/ruslanlap/CmdPal-Definition/releases/download/v1.0.4/DefinitionForCommandPalette.msixbundle"
             }
           ],
-          "release_total": 33
+          "release_total": 34
         },
         {
           "tag": "v1.0.3",
@@ -4920,7 +4920,7 @@
           "assets": [
             {
               "name": "DefinitionForCommandPalette.msixbundle",
-              "download_count": 1,
+              "download_count": 2,
               "browser_download_url": "https://github.com/ruslanlap/CmdPal-Definition/releases/download/v1.0.1/DefinitionForCommandPalette.msixbundle"
             },
             {
@@ -4929,7 +4929,29 @@
               "browser_download_url": "https://github.com/ruslanlap/CmdPal-Definition/releases/download/v1.0.1/DefinitionForCommandPalette.msixbundle.sha256"
             }
           ],
-          "release_total": 1
+          "release_total": 2
+        }
+      ]
+    },
+    {
+      "repo": "encrypt-decrypt-git-python",
+      "html_url": "https://github.com/ruslanlap/encrypt-decrypt-git-python",
+      "downloads": 33,
+      "releases": [
+        {
+          "tag": "v1.0.1",
+          "name": "Release v1.0.1",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2024-07-19T16:04:51Z",
+          "assets": [
+            {
+              "name": "cryptonit",
+              "download_count": 33,
+              "browser_download_url": "https://github.com/ruslanlap/encrypt-decrypt-git-python/releases/download/v1.0.1/cryptonit"
+            }
+          ],
+          "release_total": 33
         }
       ]
     },
@@ -4976,6 +4998,48 @@
       ]
     },
     {
+      "repo": "PowerToysRun-PackageManager",
+      "html_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager",
+      "downloads": 33,
+      "releases": [
+        {
+          "tag": "v1.0.0",
+          "name": "PackageManager v1.0.0",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2025-11-14T15:51:00Z",
+          "assets": [
+            {
+              "name": "checksums.txt",
+              "download_count": 2,
+              "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager/releases/download/v1.0.0/checksums.txt"
+            },
+            {
+              "name": "PackageManager-1.0.0-arm64.zip",
+              "download_count": 12,
+              "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager/releases/download/v1.0.0/PackageManager-1.0.0-arm64.zip"
+            },
+            {
+              "name": "PackageManager-1.0.0-arm64.zip.sha256",
+              "download_count": 1,
+              "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager/releases/download/v1.0.0/PackageManager-1.0.0-arm64.zip.sha256"
+            },
+            {
+              "name": "PackageManager-1.0.0-x64.zip",
+              "download_count": 17,
+              "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager/releases/download/v1.0.0/PackageManager-1.0.0-x64.zip"
+            },
+            {
+              "name": "PackageManager-1.0.0-x64.zip.sha256",
+              "download_count": 1,
+              "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager/releases/download/v1.0.0/PackageManager-1.0.0-x64.zip.sha256"
+            }
+          ],
+          "release_total": 33
+        }
+      ]
+    },
+    {
       "repo": "PowerToysRun-StackOverflow",
       "html_url": "https://github.com/ruslanlap/PowerToysRun-StackOverflow",
       "downloads": 33,
@@ -5014,70 +5078,6 @@
             }
           ],
           "release_total": 33
-        }
-      ]
-    },
-    {
-      "repo": "encrypt-decrypt-git-python",
-      "html_url": "https://github.com/ruslanlap/encrypt-decrypt-git-python",
-      "downloads": 32,
-      "releases": [
-        {
-          "tag": "v1.0.1",
-          "name": "Release v1.0.1",
-          "draft": false,
-          "prerelease": false,
-          "published_at": "2024-07-19T16:04:51Z",
-          "assets": [
-            {
-              "name": "cryptonit",
-              "download_count": 32,
-              "browser_download_url": "https://github.com/ruslanlap/encrypt-decrypt-git-python/releases/download/v1.0.1/cryptonit"
-            }
-          ],
-          "release_total": 32
-        }
-      ]
-    },
-    {
-      "repo": "PowerToysRun-PackageManager",
-      "html_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager",
-      "downloads": 32,
-      "releases": [
-        {
-          "tag": "v1.0.0",
-          "name": "PackageManager v1.0.0",
-          "draft": false,
-          "prerelease": false,
-          "published_at": "2025-11-14T15:51:00Z",
-          "assets": [
-            {
-              "name": "checksums.txt",
-              "download_count": 2,
-              "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager/releases/download/v1.0.0/checksums.txt"
-            },
-            {
-              "name": "PackageManager-1.0.0-arm64.zip",
-              "download_count": 12,
-              "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager/releases/download/v1.0.0/PackageManager-1.0.0-arm64.zip"
-            },
-            {
-              "name": "PackageManager-1.0.0-arm64.zip.sha256",
-              "download_count": 1,
-              "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager/releases/download/v1.0.0/PackageManager-1.0.0-arm64.zip.sha256"
-            },
-            {
-              "name": "PackageManager-1.0.0-x64.zip",
-              "download_count": 16,
-              "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager/releases/download/v1.0.0/PackageManager-1.0.0-x64.zip"
-            },
-            {
-              "name": "PackageManager-1.0.0-x64.zip.sha256",
-              "download_count": 1,
-              "browser_download_url": "https://github.com/ruslanlap/PowerToysRun-PackageManager/releases/download/v1.0.0/PackageManager-1.0.0-x64.zip.sha256"
-            }
-          ],
-          "release_total": 32
         }
       ]
     },
@@ -6003,6 +6003,22 @@
       "html_url": "https://github.com/ruslanlap/omarchy-keyarchy-plugin",
       "downloads": 0,
       "releases": []
+    },
+    {
+      "repo": "orca-uk-language-pack",
+      "html_url": "https://github.com/ruslanlap/orca-uk-language-pack",
+      "downloads": 0,
+      "releases": [
+        {
+          "tag": "v0.1.0",
+          "name": "v0.1.0 — Український мовний пакет",
+          "draft": false,
+          "prerelease": false,
+          "published_at": "2026-12-20T15:21:03Z",
+          "assets": [],
+          "release_total": 0
+        }
+      ]
     },
     {
       "repo": "palette-creator",
